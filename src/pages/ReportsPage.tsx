@@ -83,7 +83,7 @@ function ReportsContent() {
   if (!summary) return null;
 
   const handleExportMarkdown = () => {
-    const md = `# Laporan Analitik Big Data — Kelompok 3 (Kelas 3-A)
+    const md = `# Laporan Analitik Big Data — Kelompok 4 (Kelas 3-A)
 **Judul Sistem**: ${PROJECT_TITLE}
 **Institusi**: Program Studi Teknologi Rekayasa Perangkat Lunak, Jurusan Teknik, Politeknik Negeri Madiun (2026)
 **Penyusun**: ${TEAM_MEMBERS.map((m) => `${m.name} (${m.nim})`).join(', ')}
@@ -168,7 +168,7 @@ ${evaluations
           <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-accent-cyan/35 bg-accent-cyan/10 px-3 py-1 font-semibold text-accent-cyan">
               <GraduationCap className="h-3.5 w-3.5" />
-              SKPL Big Data • Kelompok 3 (Kelas 3-A)
+              SKPL Big Data • Kelompok 4 (Kelas 3-A)
             </span>
             <span className="text-text-secondary">Politeknik Negeri Madiun • 2026</span>
           </div>
